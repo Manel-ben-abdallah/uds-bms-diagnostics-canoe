@@ -14,7 +14,7 @@ Two simulated ECUs (tester and BMS) talking UDS over CAN in CANoe, with a superv
 Read and write battery data and raise threshold faults through standard automotive diagnostics (ISO 14229).
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=da641c69)
 
 `Tester ECU (client)` → `CAN bus (PowerTrain.dbc)` → `BMS ECU (server)` → `DIDs & DTCs (CDD)` → `Panel dashboard + alerts`
 
@@ -42,7 +42,7 @@ Deux ECU simulés (testeur et BMS) qui dialoguent en UDS sur CAN dans CANoe, ave
 Lire et écrire les données batterie et lever des défauts à seuils via le diagnostic automobile standard (ISO 14229).
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=da641c69)
 
 `Tester ECU (client)` → `CAN bus (PowerTrain.dbc)` → `BMS ECU (server)` → `DIDs & DTCs (CDD)` → `Panel dashboard + alerts`
 
